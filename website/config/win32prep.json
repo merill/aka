@@ -1,9 +1,10 @@
 {
   "link": "win32prep",
   "title": null,
-  "autoCrawledTitle": "GitHub - microsoft/Microsoft-Win32-Content-Prep-Tool: A tool to wrap Win32 App and then it can be uploaded to Intune",
+  "autoCrawledTitle": "GitHub - microsoft/Microsoft-Win32-Content-Prep-Tool: A tool to wrap Win32 App and then it can be uploaded to Intune · GitHub",
   "keywords": null,
   "category": "intune",
   "url": "https://github.com/microsoft/Microsoft-Win32-Content-Prep-Tool",
-  "dateAdded": "2023-05-09T03:21:02Z"
+  "dateAdded": "2023-05-09T03:21:02Z",
+  "dateChecked": "2026-12-03T02:53:50.815Z"
 }

@@ -1,9 +1,10 @@
 {
   "link": "winget-cli",
   "title": null,
-  "autoCrawledTitle": "GitHub - microsoft/winget-cli: WinGet is the Windows Package Manager. This project includes a CLI (Command Line Interface), PowerShell modules, and a COM (Component Object Model) API (Application Programming Interface).",
+  "autoCrawledTitle": "GitHub - microsoft/winget-cli: WinGet is the Windows Package Manager. This project includes a CLI (Command Line Interface), PowerShell modules, and a COM (Component Object Model) API (Application Programming Interface). · GitHub",
   "keywords": null,
   "category": null,
   "url": "https://github.com/microsoft/winget-cli",
-  "dateAdded": "2023-07-17T12:29:00Z"
+  "dateAdded": "2023-07-17T12:29:00Z",
+  "dateChecked": "2026-12-03T02:53:53.344Z"
 }

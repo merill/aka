@@ -1,9 +1,10 @@
 {
   "link": "sqlcmd",
   "title": null,
-  "autoCrawledTitle": "GitHub - microsoft/go-sqlcmd: The new sqlcmd, CLI for SQL Server and Azure SQL (winget install sqlcmd / sqlcmd create mssql / sqlcmd open ads)",
+  "autoCrawledTitle": "GitHub - microsoft/go-sqlcmd: The new sqlcmd, CLI for SQL Server and Azure SQL (winget install sqlcmd / sqlcmd create mssql / sqlcmd open ads) · GitHub",
   "keywords": null,
   "category": null,
   "url": "https://github.com/microsoft/go-sqlcmd/#readme",
-  "dateAdded": "2023-06-01T10:22:20Z"
+  "dateAdded": "2023-06-01T10:22:20Z",
+  "dateChecked": "2026-12-03T02:53:35.167Z"
 }

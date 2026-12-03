@@ -1,9 +1,10 @@
 {
   "link": "ALAppExtensions",
   "title": "",
-  "autoCrawledTitle": "GitHub - microsoft/ALAppExtensions: Repository for collaboration on Microsoft AL application add-on and localization extensions for Microsoft Dynamics 365 Business Central.",
+  "autoCrawledTitle": "GitHub - microsoft/ALAppExtensions: Business Central extensibility requests only. New pull requests are no longer accepted; application contributions have moved to BCApps. · GitHub",
   "keywords": "",
   "category": "dynamics-365",
   "url": "https://github.com/microsoft/ALAppExtensions",
-  "dateAdded": "2023-05-07T16:48:34+10:00"
+  "dateAdded": "2023-05-07T16:48:34+10:00",
+  "dateChecked": "2026-12-03T02:51:08.957Z"
 }

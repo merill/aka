@@ -1,9 +1,10 @@
 {
   "link": "AzADSPI",
   "title": null,
-  "autoCrawledTitle": "GitHub - JulianHayward/AzADServicePrincipalInsights: Insights and change tracking on Azure Active Directory Service Principals (Enterprise Applications and Applications)",
+  "autoCrawledTitle": "GitHub - JulianHayward/AzADServicePrincipalInsights: Insights and change tracking on Microsoft Entra ID Service Principals (Enterprise Applications, Applications and Managed Identities) · GitHub",
   "keywords": null,
   "category": null,
   "url": "https://github.com/JulianHayward/AzADServicePrincipalInsights",
-  "dateAdded": "2024-06-27T15:41:52Z"
+  "dateAdded": "2024-06-27T15:41:52Z",
+  "dateChecked": "2026-12-03T02:51:41.085Z"
 }
