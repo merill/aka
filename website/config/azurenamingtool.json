@@ -1,10 +1,10 @@
 {
   "link": "AzureNamingTool",
   "title": null,
-  "autoCrawledTitle": "GitHub - mspnp/AzureNamingTool: The Azure Naming Tool is a .NET 7 Blazor application, with a RESTful API. The UI consists of several pages to allow the configuration and generation of Azure Resource names. The API provides a programmatic interface for the functionality.",
+  "autoCrawledTitle": "GitHub - Azure/AzureNamingTool: The Azure Naming Tool is a .NET 10 Blazor application with a RESTful API for generating and validating Azure resource names. Features include SQLite database support, drag-and-drop configuration, Azure tenant validation, and API V2 with bulk operations. · GitHub",
   "keywords": null,
   "category": null,
   "url": "https://github.com/Azure/AzureNamingTool",
   "dateAdded": "2023-08-09T07:33:58Z",
-  "dateChecked": "2026-08-24T04:13:33.804Z"
+  "dateChecked": "2026-12-04T04:40:33.424Z"
 }

@@ -1,9 +1,10 @@
 {
   "link": "avsenterprisescalerepo",
   "title": null,
-  "autoCrawledTitle": "GitHub - Azure/Enterprise-Scale-for-AVS: Enterprise-scale for AVS represents the strategic design path and target technical state for an Azure VMware Solution (AVS) deployment. This solution provides an architectural approach and reference implementation to prepare landing zone subscriptions for a scalable Azure VMware Solution (AVS) cluster.",
+  "autoCrawledTitle": "GitHub - Azure/Enterprise-Scale-for-AVS: Enterprise-scale for AVS represents the strategic design path and target technical state for an Azure VMware Solution (AVS) deployment. This solution provides an architectural approach and reference implementation to prepare landing zone subscriptions for a scalable Azure VMware Solution (AVS) cluster. · GitHub",
   "keywords": null,
   "category": "azure",
   "url": "https://github.com/Azure/Enterprise-Scale-for-AVS",
-  "dateAdded": "2023-06-08T13:01:58Z"
+  "dateAdded": "2023-06-08T13:01:58Z",
+  "dateChecked": "2026-12-04T04:40:26.907Z"
 }

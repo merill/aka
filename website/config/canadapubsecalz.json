@@ -1,9 +1,10 @@
 {
   "link": "CanadaPubSecALZ",
   "title": null,
-  "autoCrawledTitle": "GitHub - Azure/CanadaPubSecALZ: This reference implementation is based on Cloud Adoption Framework for Azure and provides an opinionated implementation that enables ITSG-33 regulatory compliance by using NIST SP 800-53 Rev. 4 and Canada Federal PBMM Regulatory Compliance Policy Sets.",
+  "autoCrawledTitle": "GitHub - Azure/CanadaPubSecALZ: This reference implementation is based on Cloud Adoption Framework for Azure and provides an opinionated implementation that enables ITSG-33 regulatory compliance by using NIST SP 800-53 Rev. 4 and Canada Federal PBMM Regulatory Compliance Policy Sets. · GitHub",
   "keywords": null,
   "category": "azure",
   "url": "https://github.com/Azure/CanadaPubSecALZ",
-  "dateAdded": "2023-05-09T17:43:48Z"
+  "dateAdded": "2023-05-09T17:43:48Z",
+  "dateChecked": "2026-12-04T04:40:41.326Z"
 }
